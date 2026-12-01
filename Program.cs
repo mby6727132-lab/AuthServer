@@ -134,4 +134,7 @@ app.MapPost("/login", async (ToDoDbContext db, User login) =>
     return Results.Ok(new { token = new JwtSecurityTokenHandler().WriteToken(token) });
 
 });
+
+
+app.MapGet("/", () => "TodoApi is running!");
 app.Run();
